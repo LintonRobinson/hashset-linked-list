@@ -1,0 +1,17 @@
+{
+  "name": "hashset-linked-list",
+  "version": "1.0.0",
+  "description": "A link list object with methods/properties for hash setting",
+  "main": "LinkedList.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LintonRobinson/hashset-linked-list.git"
+  },
+  "keywords": [],
+  "author": "Linton Robinson",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LintonRobinson/hashset-linked-list/issues"
+  },
+  "homepage": "https://github.com/LintonRobinson/hashset-linked-list#readme"
+}
